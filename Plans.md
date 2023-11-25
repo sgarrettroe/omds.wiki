@@ -14,7 +14,8 @@
   - [ ] Look for alternatives
 * [ ] Mockup forms
   - [ ] Watch and consider Tkinter [video tutorial](https://www.youtube.com/watch?v=xH4JOEJ5Uc0)
-  - [ ] Read and consider (google cloud app](https://realpython.com/python-web-applications/) 
+  - [ ] Read and consider [google cloud app](https://realpython.com/python-web-applications/) 
+  - [ ] Read and consider [PyQt](https://www.geeksforgeeks.org/pyqt5-create-a-user-form-to-get-information/)
   - [ ] Title block
   - [ ] Substances, constituents, conditions 
     - Create new substance (needs a different name -- sample?)
