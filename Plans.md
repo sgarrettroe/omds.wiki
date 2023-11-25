@@ -13,6 +13,7 @@
   - [ ] Google Forms
   - [ ] Look for alternatives
 * [ ] Mockup forms
+  - [ ] Watch and copy [video tutorial](https://www.youtube.com/watch?v=xH4JOEJ5Uc0)
   - [ ] Title block
   - [ ] Substances, constituents, conditions 
     - Create new substance (needs a different name -- sample?)
