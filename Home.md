@@ -1,10 +1,10 @@
 Welcome to the omds wiki!
 
  
-- Plans
+- [[Plans]]
 
 - Documentation
-  - Tutorials
-  - Demos
-  - User guide
+  - [[Tutorials]]
+  - [[Demos]]
+  - [[User guide]]
 
