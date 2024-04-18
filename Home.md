@@ -8,9 +8,9 @@ The OpenMDS Project aims to
 3. provide tools to adopt complete descriptions of experiments, their data, and their metadata, such as SciData 
 4. provide the technical foundation for platforms to host, link, and search OpenMDS data
  
-- [Status](status)
+- [Status](#status)
 
-- [Plans](plans)
+- [Plans](#plans)
 
 - Documentation
   - [[Tutorials]]
