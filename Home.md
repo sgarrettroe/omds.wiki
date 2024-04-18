@@ -4,10 +4,12 @@ The purpose of this project is to enable the multidimensional spectroscopy commu
 
 The OpenMDS Project aims to 
 1. develop community standards for multidimensional spectroscopic data, metadata, and data analysis
-2. provide a reference implementation of these standards to validate community codes
+2. serve the experimental and computational communities in academia, national laboratories, and industry
+2. provide a reference implementation of these standards
 3. provide tools to adopt complete descriptions of experiments, their data, and their metadata, such as SciData 
 4. provide the technical foundation for platforms to host, link, and search OpenMDS data
- 
+5. provide reference implementations for the analysis of data
+
 - [Status](#status)
 
 - [Plans](#plans)
