@@ -13,7 +13,7 @@
   - [ ] Google Forms
   - [ ] Look for alternatives
 * [ ] Mockup forms
-  - [ ] Consider [CEDAR Embeddable Editor](https://github.com/metadatacenter/cedar-embeddable-editor?tab=readme-ov-file)
+  - [ ] Consider [CEDAR Embeddable Editor](https://github.com/metadatacenter/cedar-embeddable-editor?tab=readme-ov-file) and [this page](https://www.cos.io/blog/cedar-embeddable-editor?utm_source=osfgenearl_enl&utm_medium=email&utm_campaign=tipstricks_may)
   - [ ] Watch and consider Tkinter [video tutorial](https://www.youtube.com/watch?v=xH4JOEJ5Uc0)
   - [ ] Read and consider [google cloud app](https://realpython.com/python-web-applications/) 
   - [ ] Read and consider [PyQt](https://www.geeksforgeeks.org/pyqt5-create-a-user-form-to-get-information/)
