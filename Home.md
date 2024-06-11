@@ -18,6 +18,7 @@ The OpenMDS Project aims to
   - [[Tutorials]]
   - [[Demos]]
   - [[User guide]]
+  - [[Developer Guide]]
 
 ## Status
 The project is currently (April 2024) in the alpha phases of development. Current accomplishments include
