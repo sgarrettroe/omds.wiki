@@ -27,7 +27,7 @@ The project is currently (April 2024) in the alpha phases of development. Curren
   - includes internal documentation for units, accepts arbitrary frequency- and time-domain data
   - placeholders for raw data, processed data, and data fits
 - A reference implementation of importers and exporters to that format in Python and Matlab
-- A demonstration file format, saved as HDF5, with accompanying demontration SciData. 
+- A demonstration file format, saved as HDF5, with accompanying demonstration SciData. 
 - A tool to transcode a markup file into SciData's JSON-LD, which itself can be translated into RDF triples
 
 ## Plans
