@@ -1,7 +1,7 @@
 # Building Package
 For creating your own package, the cookie cutter package available from The Molecular Sciences Software Institute (MolSSI) can be used.  This repository is available at their [GitHub repository](https://github.com/MolSSI/cookiecutter-cms). The repository provides an in depth description for using the cookiecutter, but the necessary steps will be provided below. The cookiecutter creates the supporting files for a python package with placeholder files for user made modules. 
 
-The general steps are outlined in the list below, but click the links corresponding with your operating system ([[Mac/Linux]] / [[Windows]])for the command line prompt commands.
+The general steps are outlined in the list below, but click the links corresponding with your operating system ([[Mac/Linux]] / [[Windows]]) for the command line prompt commands.
 1. Open a python environment with conda 
 2. Install conda-forge channel
 3. Install git and cookiecutter
