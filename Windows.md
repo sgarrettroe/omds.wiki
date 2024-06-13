@@ -20,7 +20,11 @@ The environment is then activated with the below command.
 ``` conda activate <your environment name> ```
 
 2. Install necessary packages 
+In order for the cookiecutter provided from molSSI labs to run properly, the required packages need to be installed.  These packages are git and cookiecutter.  
 
+The cookiecutter package is available from the conda-forge channel, so the command shown below is used to install the cookiecutter. 
+
+``` conda install -c conda-forge cookiecutter ```
 
 
 ## Publishing Package
