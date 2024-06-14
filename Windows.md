@@ -98,3 +98,41 @@ This can be achieved by going to the heading [Adding a local repository to GitHu
 
 ## Deploying Package
 
+1. Create conda environment in root directory of package
+
+``` cd C:\\...\<your repository file> ```
+
+``` conda create --name <your environment name> ```
+
+``` conda activate <your environment name> ```
+
+2. Make sure that twine, git, and pip are installed within the environment
+
+Pip and Git and in the default conda package, so they will be in the environment already.  However, twine may need to be installed manually. 
+
+``` py -m pip install build twine ``` 
+
+3. Check the status of the package to make sure that the local repository matches the corresponding repository on GitHub.
+
+``` git status ``` 
+
+4. Tag the version according to [semantic versioning](https://semver.org/) conventions
+
+``` git tag <version number> ``` 
+
+5. Build the package using pip by creating tar.br and .whl files
+
+``` pip install build ```
+
+``` py -m build ``` 
+
+6. Create TestPyPi account and API code
+
+[TestPyPi](https://test.pypi.org/) is a website that allows package distribution and testing without impacting the main python package index. This account also provides API keys that enable package upload from the command line.  First, create an account. It will require two factor authentication. Then, navigate to account settings and click "add API token."  The provided API token is to be used as your password in the command line.  The username catagory is "__token__".
+
+7. Use twine and passcode to upload package to TestPyPi
+
+``` py -m twine upload -r testpypi -u __token__ -p <API token> dist/* ```
+
+The provided link is where your package is available for distribution
+
