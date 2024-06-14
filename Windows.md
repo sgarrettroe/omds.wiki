@@ -128,7 +128,7 @@ Pip and Git and in the default conda package, so they will be in the environment
 
 6. Create TestPyPi account and API code
 
-[TestPyPi](https://test.pypi.org/) is a website that allows package distribution and testing without impacting the main python package index. This account also provides API keys that enable package upload from the command line.  First, create an account. It will require two factor authentication. Then, navigate to account settings and click "add API token."  The provided API token is to be used as your password in the command line.  The username catagory is "__token__".
+[TestPyPi](https://test.pypi.org/) is a website that allows package distribution and testing without impacting the main python package index. This account also provides API keys that enable package upload from the command line.  First, create an account. It will require two factor authentication. Then, navigate to account settings and click "add API token."  The provided API token is to be used as your password in the command line.  The username catagory is "__ token __".
 
 7. Use twine and passcode to upload package to TestPyPi
 
