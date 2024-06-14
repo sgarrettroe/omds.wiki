@@ -94,6 +94,6 @@ To allow your package to be accessible from any directory on you computer, use t
 
 Although a GitHub repository was created, it is not visible online. 
 
-This can be achieved by going to the heading [Adding a local repository to GitHub using Git] (https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github#adding-a-local-repository-to-github-using-git) and following the directions provided.
+This can be achieved by going to the heading [Adding a local repository to GitHub using Git](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github#adding-a-local-repository-to-github-using-git) and following the directions provided.
 
 ## Publishing Package
