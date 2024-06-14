@@ -3,10 +3,9 @@ For creating your own package, the cookie cutter package available from The Mole
 
 The general steps are outlined in the list below, but click the links corresponding with your operating system ([[Mac/Linux]] / [[Windows]]) for the command line prompt commands.
 1. Open a python environment with conda 
-2. Install conda-forge channel
-3. Install git and cookiecutter
-4. Use cookiecutter to install package 
-5. Enter in metadata 
+2. Install git and cookiecutter
+3. Use cookiecutter to create package framework
+4. Enter in metadata 
 
 # Publishing Package to TestPyPi 
 
