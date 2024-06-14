@@ -47,27 +47,42 @@ The cookiecutter writes information to certain files based on the needs for the 
 >  [6/9] description (A short description of the project (less than one line).): 
 
 >  [7/9] Select open_source_license
-    1 - MIT
-    2 - BSD-3-Clause
-    3 - LGPLv3
-    4 - Not Open Source
-    Choose from [1/2/3/4] (1): 
+
+   > 1 - MIT
+
+   > 2 - BSD-3-Clause
+
+   > 3 - LGPLv3
+
+   > 4 - Not Open Source
+
+   > Choose from [1/2/3/4] (1): 
 
 >  [8/9] Select dependency_source
-    1 - Prefer conda-forge with pip fallback
-    2 - Prefer default anaconda channel with pip fallback
-    3 - Dependencies from pip only (no conda)
-    Choose from [1/2/3] (1): 
+    
+>   1 - Prefer conda-forge with pip fallback
+
+>   2 - Prefer default anaconda channel with pip fallback
+
+>   3 - Dependencies from pip only (no conda) 
+
+>   Choose from [1/2/3] (1): 
 
 >  [9/9] Select include_ReadTheDocs
-    1 - y
-    2 - n
-    Choose from [1/2] (1):
+
+>   1 - y
+
+>   2 - n
+
+>   Choose from [1/2] (1):
 
 >  [9/9] Select include_ReadTheDocs
-    1 - y
-    2 - n
-    Choose from [1/2] (1):
+
+>   1 - y
+
+>   2 - n
+
+>   Choose from [1/2] (1):
 
 Once the metadata has been saved, then the skeleton files will be saved to the directory that you are in on the command line.  Git will also create a repository on GitHub if the name is available. 
 
