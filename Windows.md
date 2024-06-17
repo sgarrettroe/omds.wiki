@@ -4,7 +4,7 @@
 
 A python environment can be created with the venv package through pip, it this tutorial recommends using conda. 
 The conda software can be downloaded from their [distributor link](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).  Any of the provided installers will work for package development. 
-With conda installed open the anaconda prompt. Change directory into the repository where the file is kept with the command cd. 
+With conda installed open the anaconda prompt. Change directory into the file directory where you want to store the repository for the package with the command cd. 
 
 ``` cd C:\\...\<your repository file> ```
 
