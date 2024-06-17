@@ -6,7 +6,7 @@ A python environment can be created with the venv package through pip, it this t
 The conda software can be downloaded from their [distributor link](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).  Any of the provided installers will work for package development. 
 With conda installed open the anaconda prompt. Change directory into the file directory where you want to store the repository for the package with the command cd. 
 
-``` cd C:\\...\<your repository file> ```
+``` cd C:\\...<your file path> ```
 
 The default environment is the base environment.  However, a new environment needs to be created.  It can be created with the command below. 
 
@@ -92,7 +92,9 @@ Once the metadata has been saved, then the skeleton files will be saved to the d
 
 The next steps listed are recommended but not required. 
 
-To allow your package to be accessible from any directory on you computer, use the following command.  This places the package in your python site-packages folder.
+To allow your package to be accessible from any directory on you computer, change into the file of your newly created package and use the following pip command.  This places the package in your python site-packages folder.
+
+``` cd <your package name> ```
 
 ``` pip install -e . ```
 
