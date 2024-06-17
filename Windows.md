@@ -1,6 +1,7 @@
 # Windows os commands
 ## Building Package
 1. Create python environment 
+
 A python environment can be created with the venv package through pip, it this tutorial recommends using conda. 
 The conda software can be downloaded from their [distributor link](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).  Any of the provided installers will work for package development. 
 With conda installed open the anaconda prompt. Change directory into the repository where the file is kept with the command cd. 
@@ -20,6 +21,7 @@ The environment is then activated with the below command.
 ``` conda activate <your environment name> ```
 
 2. Install necessary packages 
+
 In order for the cookiecutter provided from molSSI labs to run properly, the required packages need to be installed.  These packages are git and cookiecutter.  
 
 The cookiecutter package is available from the conda-forge channel, so the command shown below is used to install the cookiecutter. 
@@ -27,11 +29,13 @@ The cookiecutter package is available from the conda-forge channel, so the comma
 ``` conda install -c conda-forge cookiecutter ```
 
 3. Create package framework
+
 The cookiecutter creates all the essential files on command based on the framework provided from molSSI labs.  The command below enables this. 
 
 ``` cookiecutter gh:molssi/cookiecutter-cms ```
 
 4. Contributing meta data
+
 The cookiecutter writes information to certain files based on the needs for the project.  This is outlines more in the MolSCI labs [README](https://github.com/MolSSI/cookiecutter-cms) file.  The software will prompt the user with 9 questions. 
 
 >  [1/9] project_name (ProjectName): 
